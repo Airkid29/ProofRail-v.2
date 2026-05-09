@@ -51,3 +51,9 @@ target/
 # Database
 *.db
 *.sqlite
+
+
+DELIVERABLES.md
+DEPLOY.md
+HACKATHON.md
+START_HERE.md
